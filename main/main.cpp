@@ -20,7 +20,7 @@
 
 #define TEST_DELAY_TIME_MS (3000)
 
-static char *TAG = "FNK104N_Jet";
+static char *TAG = "FNK0104N_Jet";
 
 esp_lcd_panel_io_handle_t io_handle = NULL;
 esp_lcd_panel_handle_t panel_handle = NULL;

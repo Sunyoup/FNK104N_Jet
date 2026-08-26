@@ -1,4 +1,4 @@
-# FNK104N_Jet
+# FNK0104N_Jet
 
 This is an application of CubeCoders' Jet (https://github.com/CubeCoders/Jet) 3D renderring library.
 
@@ -19,8 +19,8 @@ https://github.com/Freenove/Freenove_ESP32_S3_Display
 This is tested with ESP-IDF v5.5.3 .
 
 ```
-git clone --recursive https://github.com/Sunyoup/FNK104N_Jet.git
-cd FNK104N_Jet
+git clone --recursive https://github.com/Sunyoup/FN0K104N_Jet.git
+cd FNK0104N_Jet
 rm -rf components/Jet/src/JetConfig.example.hpp
 cp JetConfig.hpp components/Jet/src/
 idf.py menuconfig
